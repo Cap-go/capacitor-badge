@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-badge</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-badge</h1>
+      <p class="lead">Read, set, increment, and clear the app icon badge count.</p>
+
+      <label for="badge-count">Badge count</label>
+      <input id="badge-count" type="number" min="0" step="1" value="3" />
+
+      <div class="actions">
+        <button id="set-badge">Set badge</button>
+        <button id="get-badge">Get badge</button>
+        <button id="increase-badge">Increase (+1)</button>
+        <button id="decrease-badge">Decrease (-1)</button>
+        <button id="clear-badge">Clear</button>
+        <button id="check-supported">Is supported</button>
+        <button id="check-permissions">Check permissions</button>
+        <button id="request-permissions">Request permissions</button>
+        <button id="get-version">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
