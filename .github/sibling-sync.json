@@ -1,0 +1,20 @@
+{
+  "selfRepo": "Cap-go/capacitor-badge",
+  "selfPlugin": "@capgo/capacitor-badge",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-rich-notifications",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-rich-notifications",
+      "role": "subset",
+      "sharedScope": [
+        "App icon badge count management (iOS UNUserNotificationCenter.setBadgeCount and Android launcher badging)"
+      ],
+      "outOfScope": [
+        "Local notification scheduling, Android channels/groups, progress bars, inline reply actions"
+      ],
+      "lastReviewedPeerSha": "b759d80d0cc7c86dc316ac2e1bae35609dd8d959",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}

@@ -143,6 +143,17 @@ The `example-app/` folder is linked via `file:..` and validates native and web w
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-rich-notifications`](https://github.com/Cap-go/capacitor-rich-notifications) ([docs](https://capgo.app/docs/plugins/rich-notifications/)) — Need more than Setting the app icon badge count (`setBadge` in `rich-notifications` vs `get`, `set`, `increase`, `decrease`, `clear`, `isSupported` in `badge`)? `@capgo/capacitor-rich-notifications` includes this plus Rich local notifications, Android channels & channel groups, progress bars, scheduling, custom action buttons, and notification management.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`get()`](#get)
