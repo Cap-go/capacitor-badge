@@ -4,7 +4,7 @@ import Capacitor
 
 @objc(BadgePlugin)
 public class BadgePlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.2"
+    private let pluginVersion: String = "9.0.3"
 
     public let identifier = "BadgePlugin"
     public let jsName = "Badge"
